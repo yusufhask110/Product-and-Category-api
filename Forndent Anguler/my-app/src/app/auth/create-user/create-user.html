@@ -1,0 +1,54 @@
+<div class="mt-5">
+  <h3 class="text-center mb-3">Update User</h3>
+  <form [formGroup]="userForm" (ngSubmit)="submit()" class="card p-3 shadow-sm">
+
+    <!-- UserId Input (Visible)
+    <div class="mb-3">
+      <label>User ID</label>
+      <input type="number" formControlName="userId" class="form-control" />
+      <small *ngIf="userForm.get('userId')?.invalid && userForm.get('userId')?.touched" class="text-danger">
+        User ID is required
+      </small>
+    </div> -->
+
+    <!-- Username -->
+    <div class="mb-3">
+      <label>Username</label>
+      <input type="text" formControlName="userName" class="form-control" />
+      <small *ngIf="userForm.get('userName')?.invalid && userForm.get('userName')?.touched" class="text-danger">
+        Username is required
+      </small>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" formControlName="email" class="form-control" />
+      <small *ngIf="userForm.get('email')?.invalid && userForm.get('email')?.touched" class="text-danger">
+        Valid email is required
+      </small>
+    </div>
+
+    <!-- Password -->
+    <!-- <div class="mb-3">
+      <label>Password</label>
+      <input type="password" formControlName="password" class="form-control" />
+      <small *ngIf="userForm.get('password')?.invalid && userForm.get('password')?.touched" class="text-danger">
+        Password is required
+      </small>
+    </div> -->
+
+    <!-- Role -->
+    <div class="mb-3">
+      <label>Role</label>
+      <select formControlName="role" class="form-select">
+        <option value="User">User</option>
+        <option value="Admin">Admin</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-warning w-100">
+      Update User
+    </button>
+  </form>
+</div>

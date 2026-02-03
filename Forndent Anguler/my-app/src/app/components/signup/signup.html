@@ -1,0 +1,32 @@
+<!-- <p-toast></p-toast>
+
+<h2>Signup</h2>
+
+<form #signupForm="ngForm" (ngSubmit)="signup(signupForm)">
+
+  <div>
+    <input [(ngModel)]="user.username" name="username" placeholder="Username" required />
+  </div>
+
+  <div>
+    <input [(ngModel)]="user.email" name="email" placeholder="Email" required />
+  </div>
+
+  <div>
+    <input [(ngModel)]="user.password" name="password" type="password" placeholder="Password" required />
+  </div>
+
+   Role Select (PrimeNG Listbox) 
+  <div>
+    <p-listbox
+      [options]="roles"
+      [(ngModel)]="user.Role"
+      name="role"
+      optionLabel="label"
+      optionValue="value"
+      style="width:250px">
+    </p-listbox>
+  </div>
+
+  <button type="submit">Signup</button>
+</form>

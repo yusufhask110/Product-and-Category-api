@@ -1,0 +1,30 @@
+.custom-form label {
+  display: block;
+  margin-bottom: 6px; /* label aur input ke beech spacing */
+  font-weight: 500;
+}
+
+.custom-form .p-field input,
+.custom-form .p-field select {
+  width: 50%; /* input aur dropdown ki width */
+}
+
+.custom-form {
+  max-width: 600px; /* form ki width control */
+  width: 100%;
+}
+
+.form-wrapper {
+  display: flex;
+  margin-top: 5vw;
+  justify-content: center; /* form center horizontally */
+  align-items: center;     /* vertically bhi center ho sakta hai */
+  margin-left: 30%;
+}
+
+.custom-toast {
+  background-color: #181616; /* Dark background */
+  color: #fff; /* White text */
+  border-radius: 5px;
+  padding: 10px 15px;
+}

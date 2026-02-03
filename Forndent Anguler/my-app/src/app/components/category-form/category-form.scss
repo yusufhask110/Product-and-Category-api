@@ -1,0 +1,29 @@
+.custom-form label {
+  display: block;
+  margin-bottom: 6px; /* Yeh spacing deta hai label aur input ke beech */
+  font-weight: 500;
+  ;
+}
+.custom-form .p-field input {
+  width:50%;
+
+}
+.custom-form {
+  max-width: 600px; /* Optional: control form width */
+  width: 100%;
+}
+.form-wrapper {
+  display: flex;
+  margin-top: 5vw;
+  justify-content: center; /* Horizontal center */
+  align-items: center;     /* Vertical center (optional) */
+  margin-left: 30%;
+//   min-height: 100vh;       /* Full screen height (for vertical center) */
+}
+
+.custom-toast {
+    background-color: #181616; /* Dark background */
+    color: #fff; /* White text */
+    border-radius: 5px;
+    padding: 10px 15px;
+}

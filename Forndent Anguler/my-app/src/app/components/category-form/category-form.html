@@ -1,0 +1,27 @@
+<div class="form-wrapper">
+  <form [formGroup]="form" class="custom-form">
+    <h3>Category Form</h3>
+
+    <div class="p-field mt-4">
+      <label for="categoryName">Name</label>
+      <input type="text" id="categoryName" pInputText formControlName="categoryName" />
+        <div *ngIf="form.controls['categoryName'].invalid && form.controls['categoryName'].touched" style="color:red;">
+      Category Name is required
+    </div>
+    </div>
+    
+
+    <div class="p-field">
+      <label for="description">Description</label>
+      <input type="text" id="description" pInputText formControlName="description" />
+       <div *ngIf="form.controls['description'].invalid && form.controls['description'].touched" style="color:red;">
+      description Name is required
+    </div>
+    </div>
+
+    <input type="hidden" formControlName="categoryId" />
+ 
+    <br>
+    <button type="button" pButton class="p-button-primary" (click)="saveCategory()">Save</button>
+  </form>
+</div>

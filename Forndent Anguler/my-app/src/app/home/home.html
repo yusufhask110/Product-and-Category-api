@@ -1,0 +1,57 @@
+<!-- ---------------- LOGIN FORM ---------------- -->
+<div *ngIf="isLoginMode">
+  <h3 class="text-center mb-3">Login</h3>
+  <span *ngIf="userName">Welcome, {{ userName }}</span>
+
+  <form (ngSubmit)="onLogin(loginForm)" #loginForm="ngForm" class="card p-3 shadow-sm">
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" [(ngModel)]="loginData.email" name="email" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+      <label>Password</label>
+      <input type="password" [(ngModel)]="loginData.password" name="password" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-success w-100">Login</button>
+  </form>
+</div>
+
+<!-- ---------------- SIGNUP FORM ---------------- -->
+<div *ngIf="!isLoginMode">
+  <h3 class="text-center mb-3">Signup</h3>
+   
+  <form (ngSubmit)="onSignup(signupForm)" #signupForm="ngForm" class="card p-3 shadow-sm">
+    <div class="mb-3">
+      <label>Username</label>
+      <input type="text" [(ngModel)]="signupData.username" name="username" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" [(ngModel)]="signupData.email" name="email" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+      <label>Password</label>
+      <input type="password" [(ngModel)]="signupData.password" name="password" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Signup</button>
+  </form>
+
+  
+</div>
+
+
+<!-- ---------------- TOGGLE BUTTONS ---------------- -->
+<div class="container mt-4">
+  <div class="text-center mb-3">
+    <button class="btn btn-primary me-2" (click)="isLoginMode = true">Login</button>
+    <button class="btn btn-secondary" (click)="isLoginMode = false">Signup</button>
+  </div>
+
+  <!-- Toast Messages -->
+  <p-toast></p-toast>
+</div>

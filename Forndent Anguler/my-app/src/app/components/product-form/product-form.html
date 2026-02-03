@@ -1,0 +1,34 @@
+<div class="form-wrapper">
+  <form [formGroup]="form" (ngSubmit)="saveProduct()" class="custom-form">
+
+    <div class="p-field">
+      <label>Product Name</label>
+      <input type="text" formControlName="productName" pInputText />
+       <div *ngIf="form.controls['productName'].invalid && form.controls['productName'].touched" style="color: red;">
+    Product Name is required.
+  </div>
+    </div>
+
+    <div class="p-field">
+      <label>Price</label>
+      <input type="number" formControlName="price" pInputText />
+      
+    </div>
+
+    <div class="p-field">
+      <label>Select Category</label>
+      
+        <select formcontrolname = " categoryid" pInputText>
+        <option value="">-- Select Category --</option>
+        <option *ngFor="let cat of categories" [value]="cat.categoryId">
+          {{ cat.categoryName }}
+        </option>
+      </select>
+    </div>
+
+    <button type="submit" pButton label="Save Product"></button>
+  </form>
+</div>
+
+
+
